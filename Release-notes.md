@@ -1,0 +1,39 @@
+## 1.3.0 (Dec 10, 2012)
+* support for Bootstrap 2.2.2
+* added HTML5 inputs: email, url, tel, number, range
+* removed default dataType=json. If you are using json please set `ajaxOptions` config.
+* `submit` method refactored. See [changelog](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt) for details.
+* `params` defined as function now overwrites original ajax data (not append!). If you are using it, please see [updated docs](http://vitalets.github.com/x-editable/docs.html#editable).
+* some other fixes
+
+## 1.2.0 (Dec 6, 2012)
+New version contains some changes *incompatible with 1.1.1*!  
+Please, look through [changelog](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt) before updating.
+* `render` event was replaced with `display` callback. It gives more flexibility to display value, even into another element
+* all callback's scope was changed to *element*. Check your `validate`, `success` and etc methods for using `this` keyword
+* `$.fn.editableform.types` replaced with `$.fn.editabletypes`. It allows including inputs before editableform is loaded. Also `$.fn.editableform.utils` replaced with `$.fn.editableutils`
+* `hidden` event now has `reason` parameter allowing smart focusing between editable elements. See [updated demo](http://vitalets.github.com/x-editable/demo.html)
+* many other fixes
+
+## 1.1.1 (Nov 30, 2012)
+* activate editable by `dblclick` and `mouseover`
+* hide buttons via new `showButtons` option
+* write your own inputs (see *address* in [demo](http://vitalets.github.com/x-editable/demo.html))
+* and some [other changes](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt)
+
+## 1.1.0 (Nov 27, 2012)
+* Added new input type `checklist`. Try it in [demo](http://vitalets.github.com/x-editable/demo.html)
+* In *date* widgets appeared *clear* button to reset date
+* CSS was refactored to ensure IE7+ support
+* Form template was a bit changed. If you use overwritten template in your projects please refer to global templates [section](http://vitalets.github.com/x-editable/docs.html#global) before update
+
+## 1.0.0 (Nov 19, 2012)
+Initial release of X-editable. This library is new life of [bootstrap-editable plugin](http://vitalets.github.com/bootstrap-editable) (1.1.4) that was strongly refactored and improved.  
+Main reasons caused re-branding and creation of new project are: 
+* support not only *Twitter Bootstrap* but also *jQuery UI* and pure *jQuery* (based on the same logic)
+* different container classes to show form: *popover*, *tooltip*, *poshytip*
+* *inline* and *popup* modes
+* new directory structure and separate js files allowing easy extending  
+
+Please see [changelog](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt) for upgrade instructions from bootstrap-editable.
+
