@@ -9,7 +9,9 @@ Future plans and features:
 * popup and inline on the same page? ([#51](https://github.com/vitalets/x-editable/issues/51))
 
 ### (not versioned)
-* add **datetime** picker
+* wysihtml5 input ([#60](https://github.com/vitalets/x-editable/issues/60))
+* file uploads ([#50](https://github.com/vitalets/x-editable/issues/50))
+* add **datetime** picker: https://github.com/tarruda/bootstrap-datetimepicker 
 * use popup versions of datepicker/timepicker in inline editable mode
 * IOS-style clear button in `text` input
 * bootstrap typeahead and jquery ui autocomplete
