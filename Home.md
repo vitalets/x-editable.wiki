@@ -1,4 +1,4 @@
-**X-editable** is small javascript library that helps you to create editable elements on your page.  
+**X-editable** is javascript library for creating editable elements on the page.  
 It can be used with *Twitter Bootstrap*, *jQuery UI* or pure *jQuery*.
 * [Release notes](https://github.com/vitalets/x-editable/wiki/Release-notes)
 * [Roadmap](https://github.com/vitalets/x-editable/wiki/Roadmap)
