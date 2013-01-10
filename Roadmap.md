@@ -2,18 +2,19 @@ Future plans and features:
 
 ### 1.4.0
 * use inline datepicker from [upstream](https://github.com/eternicode/bootstrap-datepicker) instead of own ([#31](https://github.com/vitalets/x-editable/issues/31))
-* new input type **combodate** allowing to input date, time and datetime as dropdowns
-* integrate [clockface](http://vitalets.github.com/clockface) timepicker
+* new input type [combodate](http://vitalets.github.com/combodate) allowing to input date, time and datetime as dropdowns
 * display server response directly into element ([#45](https://github.com/vitalets/x-editable/issues/45))
-* add namespace `editable` when triggering events
-* popup and inline on the same page? ([#51](https://github.com/vitalets/x-editable/issues/51))
-
-### (not versioned)
+* popup and inline on the same page ([#51](https://github.com/vitalets/x-editable/issues/51))
 * wysihtml5 input ([#60](https://github.com/vitalets/x-editable/issues/60))
-* file uploads ([#50](https://github.com/vitalets/x-editable/issues/50))
-* add **datetime** picker: https://github.com/tarruda/bootstrap-datetimepicker 
 * use popup versions of datepicker/timepicker in inline editable mode
 * IOS-style clear button in `text` input
+
+
+### (not versioned)
+* add namespace `editable` when triggering events
+* file uploads ([#50](https://github.com/vitalets/x-editable/issues/50))
+* integrate [clockface](http://vitalets.github.com/clockface) timepicker. Needs UI refactor.
+* add **datetime** picker: https://github.com/tarruda/bootstrap-datetimepicker 
 * bootstrap typeahead and jquery ui autocomplete
 * optgroup in select
 * turning several fields into classic form
