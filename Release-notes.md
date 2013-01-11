@@ -1,3 +1,21 @@
+## 1.4.0 (Jan 11, 2013)
+Several pretty features added:   
+ 
+* new option **mode** to setup **popup** / **inline** just in code, no more `*-inline.js` files in dist
+* new input [combodate](http://vitalets.github.com/combodate) to enter date, time and datetime
+* new input **wysihtml5** based on [bootstrap-wysihtml5](https://github.com/jhollingworth/bootstrap-wysihtml5)
+* datepicker changed for inline mode to show input with button 
+* IOS-style clear button for text inputs 
+* many other fixes, please review [changelog](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt) before update
+
+Great thanks for your contribution and feedback!
+
+**Downloads:**
+* [Bootstrap build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.4.0.zip)
+* [jQuery UI build](http://vitalets.github.com/x-editable/assets/zip/jqueryui-editable-1.4.0.zip)
+* [jQuery build](http://vitalets.github.com/x-editable/assets/zip/jquery-editable-1.4.0.zip)
+
+
 ## 1.3.0 (Dec 10, 2012) 
 * support for Bootstrap 2.2.2
 * added HTML5 inputs: email, url, tel, number, range
