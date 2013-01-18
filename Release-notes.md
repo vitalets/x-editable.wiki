@@ -1,3 +1,15 @@
+## 1.4.1 (Jan 18, 2013)
+* added support of [select2](http://ivaynberg.github.com/select2)
+* added support of [bootstrap typeahead](http://twitter.github.com/bootstrap/javascript.html#typeahead)
+* new option `selector` allowing to work with dynamically created elements
+* optgroups in select 
+* some other [fixes](assets/x-editable/CHANGELOG.txt)
+
+**Downloads:**
+* [Bootstrap build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.4.1.zip)
+* [jQuery UI build](http://vitalets.github.com/x-editable/assets/zip/jqueryui-editable-1.4.1.zip)
+* [jQuery build](http://vitalets.github.com/x-editable/assets/zip/jquery-editable-1.4.1.zip)
+
 ## 1.4.0 (Jan 11, 2013)
 Several pretty features added:   
  
