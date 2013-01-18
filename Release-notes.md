@@ -3,7 +3,7 @@
 * added support of [bootstrap typeahead](http://twitter.github.com/bootstrap/javascript.html#typeahead)
 * new option `selector` allowing to work with dynamically created elements
 * optgroups in select 
-* some other [fixes](assets/x-editable/CHANGELOG.txt)
+* some other [fixes](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt)
 
 **Downloads:**
 * [Bootstrap build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.4.1.zip)
