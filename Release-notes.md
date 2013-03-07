@@ -1,3 +1,15 @@
+## 1.4.2 (Mar 7, 2013)
+* added support of jQuery 1.9+
+* upgrade to [moment.js 2.0](http://momentjs.com)
+* update bootstrap-datepicker to [upstream](https://github.com/eternicode/bootstrap-datepicker)
+* `source` parameter improved: defined as function it gets scope of element and can return url 
+* several [bugfixes](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt)
+
+**Downloads:**
+* [Bootstrap build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.4.2.zip)
+* [jQuery UI build](http://vitalets.github.com/x-editable/assets/zip/jqueryui-editable-1.4.2.zip)
+* [jQuery build](http://vitalets.github.com/x-editable/assets/zip/jquery-editable-1.4.2.zip)
+
 ## 1.4.1 (Jan 18, 2013)
 * added support of [select2](http://ivaynberg.github.com/select2)
 * added support of [bootstrap typeahead](http://twitter.github.com/bootstrap/javascript.html#typeahead)
