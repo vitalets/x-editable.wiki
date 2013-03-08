@@ -1,3 +1,11 @@
+## 1.4.3 (Mar 8, 2013)
+* hotfix for jQuery UI 1.9+ (see [#32](https://github.com/vitalets/x-editable/issues/32))  
+
+**Downloads:**
+* [Bootstrap build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.4.3.zip)
+* [jQuery UI build](http://vitalets.github.com/x-editable/assets/zip/jqueryui-editable-1.4.3.zip)
+* [jQuery build](http://vitalets.github.com/x-editable/assets/zip/jquery-editable-1.4.3.zip)
+
 ## 1.4.2 (Mar 7, 2013)
 * added support of jQuery 1.9+
 * upgrade to [moment.js 2.0](http://momentjs.com)
