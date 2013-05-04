@@ -1,3 +1,16 @@
+## 1.4.4 (May 4, 2013)
+* added bootstrap-datetimepicker, see [updated demo](http://vitalets.github.com/x-editable/demo.html)
+* ability to show buttons at bottom instead of right [#198](https://github.com/vitalets/x-editable/issues/198)
+* upgrade to bootstrap 2.3.1
+* upgrade to [bootstrap-datepicker 1.0.2](https://github.com/eternicode/bootstrap-datepicker)
+* upgrade to [select2 3.3.2](http://ivaynberg.github.com/select2)
+* many other [bugfixes](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt)
+
+**Downloads:**
+* [Bootstrap build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.4.4.zip)
+* [jQuery UI build](http://vitalets.github.com/x-editable/assets/zip/jqueryui-editable-1.4.4.zip)
+* [jQuery build](http://vitalets.github.com/x-editable/assets/zip/jquery-editable-1.4.4.zip)
+
 ## 1.4.3 (Mar 8, 2013)
 * hotfix for jQuery UI 1.9+ (see [#32](https://github.com/vitalets/x-editable/issues/32))  
 
