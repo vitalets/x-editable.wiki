@@ -1,3 +1,28 @@
+## 1.4.6 (Aug 8, 2013)
+* smart popup positioning
+* `defaultValue` option
+* HTML5 time input
+* composer support 
+* [other fixes](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt)
+
+**Downloads:**
+* [Bootstrap build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.4.6.zip)
+* [jQuery UI build](http://vitalets.github.com/x-editable/assets/zip/jqueryui-editable-1.4.6.zip)
+* [jQuery build](http://vitalets.github.com/x-editable/assets/zip/jquery-editable-1.4.6.zip)
+
+#### 1.4.5 (Jun 23, 2013)
+* select2 input now supports remote source
+* element is pretty highlighted after update
+* solved conflict of bootstrap datepicker and jQuery UI datepicker
+* datetimepicker keeps position when changing modes 
+* `sourceCache` option of select input turns off cache totally
+* other [bugfixes](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt)
+
+**Downloads:**
+* [Bootstrap build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.4.5.zip)
+* [jQuery UI build](http://vitalets.github.com/x-editable/assets/zip/jqueryui-editable-1.4.5.zip)
+* [jQuery build](http://vitalets.github.com/x-editable/assets/zip/jquery-editable-1.4.5.zip)
+
 ## 1.4.4 (May 4, 2013)
 * added bootstrap-datetimepicker, see [updated demo](http://vitalets.github.com/x-editable/demo.html)
 * ability to show buttons at bottom instead of right [#198](https://github.com/vitalets/x-editable/issues/198)
