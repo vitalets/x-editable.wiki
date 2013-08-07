@@ -1,6 +1,6 @@
 * support bootstrap 3!
 * mobile devices
-* add namespace `editable` when triggering events
+* namespaced events: `xxx.editable`
 * turning several fields into classic form ([#74](https://github.com/vitalets/x-editable/issues/74))
 * file uploads ([#50](https://github.com/vitalets/x-editable/issues/50))
 * foundation support
