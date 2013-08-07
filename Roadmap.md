@@ -1,11 +1,10 @@
-Future plans:
-
-### (not versioned)
+* support bootstrap 3!
+* mobile devices
 * add namespace `editable` when triggering events
 * turning several fields into classic form ([#74](https://github.com/vitalets/x-editable/issues/74))
 * file uploads ([#50](https://github.com/vitalets/x-editable/issues/50))
 * foundation support
-* custom dist builder: pick only widgets you need
+* migrate to grunt 0.4 + custom dist builder: pick only widgets you need
 
 Minor changes are not shown.   
 Please feel free to open [issues](https://github.com/vitalets/x-editable/issues) with your ideas. Great thanks for your support!
