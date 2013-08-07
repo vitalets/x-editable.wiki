@@ -10,7 +10,7 @@
 * [jQuery UI build](http://vitalets.github.com/x-editable/assets/zip/jqueryui-editable-1.4.6.zip)
 * [jQuery build](http://vitalets.github.com/x-editable/assets/zip/jquery-editable-1.4.6.zip)
 
-#### 1.4.5 (Jun 23, 2013)
+## 1.4.5 (Jun 23, 2013)
 * select2 input now supports remote source
 * element is pretty highlighted after update
 * solved conflict of bootstrap datepicker and jQuery UI datepicker
