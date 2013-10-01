@@ -1,3 +1,16 @@
+## 1.5.0 (Oct 1, 2013)
+* support of Bootstrap 3
+* add [twitter typeahed.js](http://twitter.github.io/typeahead.js) input
+* update select2 to 3.4.3
+* new options `escape` and `sourceOptions` 
+* [full changelog](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt)
+
+**Downloads:**
+* [Bootstrap build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.5.0.zip)
+* [jQuery UI build](http://vitalets.github.com/x-editable/assets/zip/jqueryui-editable-1.5.0.zip)
+* [jQuery build](http://vitalets.github.com/x-editable/assets/zip/jquery-editable-1.5.0.zip)
+
+
 ## 1.4.6 (Aug 8, 2013)
 * smart popup positioning
 * `defaultValue` option
