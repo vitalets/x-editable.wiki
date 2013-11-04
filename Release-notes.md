@@ -1,3 +1,14 @@
+## 1.5.1 (Nov 4, 2013)
+* support bootstrap popover = `auto`
+* `validate` method can change the value 
+* select2 tags mode fixed
+
+**Downloads:**
+* [Bootstrap 3 build](http://vitalets.github.com/x-editable/assets/zip/bootstrap3-editable-1.5.1.zip)
+* [Bootstrap 2 build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.5.1.zip)
+* [jQuery UI build](http://vitalets.github.com/x-editable/assets/zip/jqueryui-editable-1.5.1.zip)
+* [jQuery build](http://vitalets.github.com/x-editable/assets/zip/jquery-editable-1.5.1.zip)
+
 ## 1.5.0 (Oct 1, 2013)
 * support of Bootstrap 3
 * add [twitter typeahed.js](http://twitter.github.io/typeahead.js) input
@@ -6,7 +17,8 @@
 * [full changelog](http://vitalets.github.com/x-editable/assets/x-editable/CHANGELOG.txt)
 
 **Downloads:**
-* [Bootstrap build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.5.0.zip)
+* [Bootstrap 3 build](http://vitalets.github.com/x-editable/assets/zip/bootstrap3-editable-1.5.0.zip)
+* [Bootstrap 2 build](http://vitalets.github.com/x-editable/assets/zip/bootstrap-editable-1.5.0.zip)
 * [jQuery UI build](http://vitalets.github.com/x-editable/assets/zip/jqueryui-editable-1.5.0.zip)
 * [jQuery build](http://vitalets.github.com/x-editable/assets/zip/jquery-editable-1.5.0.zip)
 
