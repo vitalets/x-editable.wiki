@@ -1,3 +1,10 @@
+# Short Term (Q1 - Q2 2017)
+
+* Resolve all known issues
+
+
+# Long Term (Q2 2017 - ∞)
+
 * support bootstrap 3!
 * mobile devices
 * namespaced events: `xxx.editable`
