@@ -1,6 +1,6 @@
 # Short Term (Q1 - Q2 2017)
 
-* Resolve all known issues
+* Resolve [all known issues](https://github.com/vitalets/x-editable/issues)
 
 
 # Long Term (Q2 2017 - ∞)
